@@ -1,0 +1,18 @@
+---
+layout: default
+title: Contact
+permalink: /contact/
+description: "Contact Predictive Dynamics Lab at Sejong University in Seoul, Republic of Korea."
+---
+<div class="wrap contents contact-grid">
+  <section>
+    <h2>Get in touch</h2>
+    <p>{{ site.data.lab.contact | escape }}</p>
+    <a class="text-link" href="mailto:{{ site.data.lab.email | escape }}">{{ site.data.lab.email | escape }}</a>
+  </section>
+  <section>
+    <h2>Location</h2>
+    <address>Predictive Dynamics Lab<br>{{ site.data.lab.department | escape }}<br>Sejong University<br>{{ site.data.lab.address | escape }}<br>{{ site.data.lab.city | escape }}</address>
+    <a class="text-link" href="{{ site.data.lab.campus_map | escape }}" target="_blank" rel="noopener">Campus map</a>
+  </section>
+</div>

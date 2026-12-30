@@ -1,0 +1,11 @@
+# Keep newest items first. Set link and label to "" to omit the source.
+- date: "April 13, 2026"
+  title: "Spring open lab and undergraduate research at Sejong"
+  text: "The Department of Artificial Intelligence and Robotics included Predictive Dynamics Lab in its spring undergraduate research program. The department scheduled lab visits for May 28."
+  link: "https://air.sejong.ac.kr/bbs/urp_grad/1110964"
+  label: "Department announcement (Korean)"
+- date: "2026"
+  title: "Tracking uncertainty in multibody systems over time"
+  text: "A paper by Seok-Hee Han, Hee-Sun Choi and Jin-Gyun Kim in Volume 66 of Multibody System Dynamics explores how updating a polynomial chaos basis can help predict motion over long time spans."
+  link: "https://doi.org/10.1007/s11044-025-10086-w"
+  label: "Read the paper"

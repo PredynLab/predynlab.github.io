@@ -1,0 +1,19 @@
+---
+layout: default
+title: Join Us
+permalink: /join-us/
+description: "How to contact Predictive Dynamics Lab about undergraduate or graduate research at Sejong University."
+---
+<section class="wrap contents">
+  <h2>Research inquiries</h2>
+  <p class="lede">Curious about a problem in <a class="text-link" href="{{ '/research/' | relative_url }}">our research</a>? Email Prof. Hee-Sun Choi at <a class="text-link" href="mailto:{{ site.data.lab.email | escape }}">{{ site.data.lab.email | escape }}</a> to ask about opportunities.</p>
+  {% for inquiry in site.data.join %}
+  <article class="line-item inquiry">
+    <h3>{{ inquiry.title | escape }}</h3>
+    <div>
+      <p>{{ inquiry.text | escape }}</p>
+      <a class="text-link" href="mailto:{{ site.data.lab.email | escape }}?subject={{ inquiry.subject | escape }}">{{ inquiry.label | escape }}</a>
+    </div>
+  </article>
+  {% endfor %}
+</section>

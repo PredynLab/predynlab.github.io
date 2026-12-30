@@ -1,0 +1,6 @@
+title: Predictive Dynamics Lab
+baseurl: ""
+theme: null
+plugins: []
+exclude:
+  - README.md

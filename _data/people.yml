@@ -1,0 +1,23 @@
+# People page. Keep each member in the appropriate group.
+# Copy a block starting with "- name:" to add a person. Use "" for an optional field.
+faculty:
+  - name: "Hee-Sun Choi"
+    role: "Principal investigator"
+    bio: "Assistant Professor, Department of Artificial Intelligence and Robotics, Sejong University"
+    email: "heesunchoi@sejong.ac.kr"
+    interests: "Research interests include multibody dynamics, physics-based machine learning and uncertainty quantification."
+
+masters:
+  - name: "김준모"
+    english: "Jun-mo Kim"
+    keywords: "Structure-preserving modeling, Long-term extrapolation, Physics conservation"
+
+undergraduates:
+  - name: "김민혁"
+    affiliation: "Dept. of AI and Robotics, Sejong University"
+  - name: "이다훈"
+    affiliation: "Dept. of AI and Robotics, Sejong University"
+  - name: "김찬우"
+    affiliation: "Dept. of AI and Robotics, Sejong University"
+  - name: "최가영"
+    affiliation: "Dept. of AI and Robotics, Sejong University"

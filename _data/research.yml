@@ -1,0 +1,25 @@
+# Each area appears on Home and Research. Keep the anchor unique.
+- title: "Multibody dynamics"
+  description: "How does a joint transmit force? What changes after impact? We model the motion of connected bodies, from simple linkages to flexible mechanisms."
+  anchor: "linkage"
+  diagram: "/assets/linkage.svg"
+  details: "When two links collide, a brief impulse can change the motion of the entire mechanism. We study how joints, contact forces and flexible components shape that response."
+  paper: "Flexible multibody systems"
+  doi: "10.1016/j.cma.2020.113480"
+
+- title: "Physics-based AI"
+  description: "A model can follow a trajectory closely at first, then drift as it gains or loses energy. We build conservation laws and mechanical constraints into models of motion."
+  anchor: "phase"
+  diagram: "/assets/phase.svg"
+  details: "For a pendulum swinging without friction, each exchange of kinetic and potential energy should leave the total unchanged. We study how to preserve that balance when a model learns the equations of motion from data."
+  paper: "Learning impulsive dynamics"
+  doi: "10.1016/j.jcp.2023.112578"
+
+- title: "Uncertainty quantification"
+  description: "Small differences in starting conditions can produce very different trajectories. We track how uncertainty grows over time and estimate when a prediction loses precision."
+  anchor: "uncertainty"
+  diagram: "/assets/uncertainty.svg"
+  details: "The double pendulum on our homepage starts from a range of nearly identical angles. Its paths separate as time passes. We study how to estimate this spread with fewer simulations."
+  paper: "Long-term prediction under uncertainty"
+  doi: "10.1007/s11044-025-10086-w"
+

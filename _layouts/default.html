@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>{% if page.title != "Home" %}{{ page.title | escape }} | {% endif %}Predictive Dynamics Lab | Sejong University</title>
+  <meta name="description" content="{{ page.description | escape }}">
+  <meta name="theme-color" content="#191e24">
+  <link rel="icon" href="{{ '/assets/pulse.svg' | relative_url }}" type="image/svg+xml">
+  <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+  <script src="{{ '/assets/site.js' | relative_url }}" defer></script>
+  {% if page.title == "Home" %}<script src="{{ '/assets/simulation.js' | relative_url }}" defer></script>{% endif %}
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header id="mast">
+  <div class="wrap nav">
+    <a href="{{ '/' | relative_url }}" class="brand" aria-label="Predictive Dynamics Lab home">
+      <span class="wordmark"><img alt="PreDyn Lab" width="2172" height="724" src="{{ '/assets/predyn-lab.png' | relative_url }}"></span>
+    </a>
+    <button id="menu" aria-controls="links" aria-expanded="false" aria-label="Menu"><i></i><i></i></button>
+    <nav id="links" aria-label="Main">
+      {% for item in site.data.navigation %}
+      <a href="{{ item.path | relative_url }}"{% if item.label == page.title %} aria-current="page"{% endif %}>{{ item.label | escape }}</a>
+      {% endfor %}
+      <a class="github" href="{{ site.data.lab.github | escape }}" target="_blank" rel="noopener noreferrer" title="Open PreDyn Lab on GitHub in a new tab">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.3 9.39 7.87 10.91.57.1.78-.25.78-.55v-2.14c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.72.08-.7.08-.7 1.16.08 1.76 1.19 1.76 1.19 1.03 1.76 2.69 1.25 3.34.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.12-3.04 0 0 .96-.31 3.16 1.18A11 11 0 0 1 12 6.07c.98 0 1.96.13 2.87.39 2.2-1.49 3.16-1.18 3.16-1.18.63 1.58.24 2.75.12 3.04.74.81 1.18 1.83 1.18 3.09 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.06.78 2.14v3.14c0 .3.21.66.79.55C20.21 21.38 23.5 17.08 23.5 12 23.5 5.65 18.35.5 12 .5Z"/></svg>GitHub
+      </a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+  {% if page.title != "Home" %}
+  <div class="page-head"><div class="wrap"><div class="overline">Predictive Dynamics Lab</div><h1>{{ page.title | escape }}</h1></div></div>
+  {% endif %}
+  {{ content }}
+</main>
+<footer>
+  <div class="wrap bottom">
+    <a href="{{ '/' | relative_url }}" class="footbrand">Predictive <span>Dynamics</span> Lab</a>
+    <div><a href="{{ site.data.lab.department_url | escape }}" target="_blank" rel="noopener">{{ site.data.lab.department | escape }}</a><br>Sejong University · Seoul, Republic of Korea</div>
+  </div>
+</footer>
+</body>
+</html>

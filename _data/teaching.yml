@@ -1,0 +1,9 @@
+# Copy a course block to add a new course. A public course website is optional.
+- term: "Fall 2026"
+  title: "Engineering Mathematics I"
+  description: "We model mechanical systems with ordinary differential equations and solve initial value problems using Laplace transforms and numerical methods."
+  url: ""
+- term: "Fall 2026"
+  title: "Linear Algebra"
+  description: "We use projections and least squares to fit models to data, then study how singular value decomposition gives low-rank approximations of matrices."
+  url: ""

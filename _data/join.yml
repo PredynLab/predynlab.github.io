@@ -1,0 +1,9 @@
+# These are inquiry suggestions. Avoid posting an opening without a confirmed date.
+- title: "Undergraduate research"
+  text: "Tell us what you are studying and what you would like to explore. A question from a mechanics class, a simulation you tried or a small programming project can make a good starting point."
+  subject: "Undergraduate%20research%20inquiry"
+  label: "Ask about undergraduate research"
+- title: "Graduate research"
+  text: "Describe a research problem that interests you and how it connects to our work. You can also mention your background in mechanics, applied mathematics or machine learning and when you hope to start."
+  subject: "Graduate%20research%20inquiry"
+  label: "Ask about graduate research"

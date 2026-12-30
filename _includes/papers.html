@@ -1,0 +1,20 @@
+<div class="papers">
+{% for paper in site.data.publications %}
+{% if page.title != "Home" or forloop.index <= 2 %}
+  <article class="paper">
+    <div class="year">{{ paper.year | escape }}</div>
+    <div>
+      <h3>{{ paper.title | escape }}</h3>
+      <p>{{ paper.authors | escape | replace: "Hee-Sun Choi", "<strong>Hee-Sun Choi</strong>" }}</p>
+      <p><em>{{ paper.journal | escape }}</em></p>
+    </div>
+    <div class="paper-links">
+      {% if paper.doi and paper.doi != "" %}<a href="https://doi.org/{{ paper.doi | escape }}" target="_blank" rel="noopener">Paper</a>{% endif %}
+      {% if paper.pdf and paper.pdf != "" %}<a href="{{ paper.pdf | escape }}" target="_blank" rel="noopener">PDF</a>{% endif %}
+      {% if paper.code and paper.code != "" %}<a href="{{ paper.code | escape }}" target="_blank" rel="noopener">Code</a>{% endif %}
+      {% if paper.dataset and paper.dataset != "" %}<a href="{{ paper.dataset | escape }}" target="_blank" rel="noopener">Dataset</a>{% endif %}
+    </div>
+  </article>
+{% endif %}
+{% endfor %}
+</div>
